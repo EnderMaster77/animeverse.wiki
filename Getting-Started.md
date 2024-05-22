@@ -14,7 +14,7 @@ Before being able to do anything, you should first download the game's code. You
 ### Importing the project
 Once the code has been downloaded, open godot and at the top left, press the import button and navigate to the extracted folder. Then, press import and edit. You should now be able to edit the game.
 
-##Animeverse's file structure
+## Animeverse's file structure
 Animeverse splits their files into 4 main folders: Assets, Scenes, Scripts and Sounds. For you, the most important will be Assets and Scenes. The assets folder contains art like animations. Scenes contain scenes, which can vary from being a character, stage, menu or anything else. Inside the Scenes folder, you will find more folders. Open the characters folder and duplicate the folder called template. Rename it to your character's name. This folder will contain all nodes related to your character, such as attacks or the sprite node. Inside the assets folder, enter the Characters folder and create a new folder with your characters name. Put all of your character's art in that folder.
 
 **NOTE:** While not strictly necessary, it is highly recommended that you follow this structure to keep everything organized.
